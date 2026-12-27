@@ -5,8 +5,8 @@ import mods.api.settings.Flag;
 import mods.api.settings.Slider;
 
 class Config {
-	public static inline final DEFAULT_X = 24;
-	public static inline final DEFAULT_Y = 175;
+	public static inline final DEFAULT_X = 140;
+	public static inline final DEFAULT_Y = 150;
 
 	public var alwaysShow(get, never):Bool;
 	public var showTileId(get, never):Bool;
