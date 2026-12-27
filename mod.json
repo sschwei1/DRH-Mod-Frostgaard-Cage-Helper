@@ -1,0 +1,10 @@
+{
+  "id": "frostgaard_cage_helper",
+  "name": "Frostgaard Cage Helper",
+  "description": "Shows which cage switch opens the Frostgaard 3-cage exit.",
+  "version": "0.1.0",
+  "author": "sschwei1",
+  "api": "1.8",
+  "entry": "Main",
+  "uses": []
+}
