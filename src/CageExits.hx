@@ -3,6 +3,12 @@ package mods.frostgaard_cage_helper;
 import mods.api.dungeon.Floor;
 
 class CageExits {
+	// Frostgaard 3-cage exit tile IDs mapped to the switch that spawns 3 knights + 3 bats
+	// and opens the exit. Found through trial and error by re-running Frostgaard repeatedly
+	// while logging each floor's exit tile ID. This was repeated until each cage had 3 hits;
+	// since all encounters fell into these 3 IDs, we assume there are no other variants.
+	// The "Show Exit Tile ID" setting exists in case another variant shows up or the overlay
+	// displays the wrong result / stays hidden.
 	static final TILES:Map<String, String> = [
 		"669.1363371508397" => "LEFT",
 		"41.1363369211000" => "MIDDLE",
